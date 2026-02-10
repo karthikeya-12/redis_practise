@@ -2,6 +2,7 @@ import sys
 import time
 
 import redis.exceptions
+from redis.typing import ResponseT
 
 from client import RedisManager
 
@@ -11,7 +12,7 @@ red = RedisManager()
 def read_messages(consumer_name: str):
     while True:
         try:
-            messages = red.client.xreadgroup(
+            messages: ResponseT = red.client.xreadgroup(
                 groupname="Navya_group",
                 consumername=consumer_name,
                 streams={"Navya": ">"},

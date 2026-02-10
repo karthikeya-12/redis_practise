@@ -12,3 +12,4 @@ wheels/
 *.ipynb
 logs/
 cache.json
+node_modules/
