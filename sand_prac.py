@@ -37,7 +37,7 @@ if __name__ == "__main__":
     print(arr)
     """
     codes = [codes, None]
-    res = asyncio.run(run(codes=codes[random.randint(0,1)]))
+    res = asyncio.run(run(codes=codes[random.randint(0, 1)]))
     print(res.__dict__)
     print(res.stdout)
     print(res.execution_time)
